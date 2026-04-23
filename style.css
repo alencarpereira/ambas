@@ -1,0 +1,192 @@
+* {
+    box-sizing: border-box;
+    /* Isso resolve o input saindo da caixa */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 15px;
+}
+
+.container {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 420px;
+}
+
+/* Painel de Banca Estilizado */
+.banca-container {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.banca-card {
+    flex: 1;
+    background: #1a472a;
+    color: white;
+    padding: 12px 8px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.banca-card small {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    opacity: 0.9;
+}
+
+/* Arrumando o input da banca dentro do card */
+#inputBanca {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding: 4px;
+    border-radius: 6px;
+}
+
+#lucroAcumulado {
+    margin: 4px 0 0 0;
+    font-size: 1.1rem;
+}
+
+h1 {
+    color: #1a472a;
+    font-size: 1.4rem;
+    text-align: center;
+    margin: 0 0 5px 0;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    /* Agora respeita o limite do container */
+    padding: 12px;
+    border: 2px solid #edf0f2;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #333;
+    transition: all 0.3s;
+}
+
+input:focus {
+    border-color: #28a745;
+    background-color: #f9fffb;
+    outline: none;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+}
+
+.row .input-group {
+    flex: 1;
+}
+
+/* Botões */
+button.btn-principal {
+    width: 100%;
+    padding: 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.2);
+    transition: all 0.2s;
+}
+
+button.btn-principal:hover {
+    background-color: #218838;
+    transform: translateY(-1px);
+}
+
+/* Cards de Resultado */
+.result-container {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px dashed #eee;
+}
+
+.card {
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.cover {
+    background-color: #f1f3f5;
+    border-left: 5px solid #6c757d;
+}
+
+.main {
+    background-color: #ebfbee;
+    border-left: 5px solid #28a745;
+}
+
+.card strong {
+    font-size: 0.75rem;
+    color: #555;
+}
+
+.card span {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-top: 5px;
+}
+
+/* Responsividade */
+@media (max-width: 380px) {
+    .container {
+        padding: 1rem;
+    }
+
+    .row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .banca-container {
+        flex-direction: column;
+    }
+}
